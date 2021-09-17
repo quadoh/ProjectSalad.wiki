@@ -20,6 +20,17 @@ Welcome to the ProjectSalad wiki!
 4) 좋아요 기능 구현
 - https://blog.naver.com/PostView.nhn?blogId=heartflow89&logNo=221042458016&parentCategoryNo=&categoryNo=96&viewDate=&isShowPopularPosts=false&from=postView
 
+5) ajax통신을 활용한 검색어 추천 기능
+- http://tcpschool.com/ajax/ajax_application_suggestion
+
+6) 출석체크:
+- https://m.blog.naver.com/PostView.nhn?blogId=rima361&logNo=221315851905&proxyReferer=https:%2F%2Fwww.google.com%2F
+
+7) 공유하기:
+- https://www.hahwul.com/2018/05/30/kakaolinkshare/
+- https://m.blog.naver.com/PostView.nhn?blogId=slimcdp&logNo=221181690854&proxyReferer=https:%2F%2Fwww.google.com%2F
+
+
 
 ------------------------
 # 예상 타임라인
